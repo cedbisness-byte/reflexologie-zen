@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://reflexio-zen-v2.vercel.app/sitemap.xml
